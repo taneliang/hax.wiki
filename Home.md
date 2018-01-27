@@ -1,6 +1,6 @@
 To do list:
 1)	Set up dependencies
-a.	View
+a.	Vue
 b.	Parcel
 c.	Firebase
 2)	Set up view using bootstrap
